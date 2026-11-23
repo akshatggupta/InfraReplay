@@ -1,0 +1,1202 @@
+[
+  {
+    "destination": {
+      "fr": "Zermatt, Alpes Suisses, Suisse",
+      "en": "Zermatt, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.01822939456688,
+      "lng": 7.747074009036277
+    },
+    "name": "Chalet Aconcagua",
+    "objectID": "670"
+  },
+  {
+    "destination": {
+      "fr": "Verbier, Alpes Suisses, Suisse",
+      "en": "Verbier, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.09099003398504,
+      "lng": 7.227223005370991
+    },
+    "name": "Chalet Foulon",
+    "objectID": "6506"
+  },
+  {
+    "destination": {
+      "fr": "Verbier, Alpes Suisses, Suisse",
+      "en": "Verbier, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.0989229028634,
+      "lng": 7.235704070683354
+    },
+    "name": "Chalet Vicuña",
+    "objectID": "7989"
+  },
+  {
+    "destination": {
+      "fr": "Zermatt, Alpes Suisses, Suisse",
+      "en": "Zermatt, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.01513942409482,
+      "lng": 7.752170225951805
+    },
+    "name": "Chalet Denali",
+    "objectID": "5032"
+  },
+  {
+    "destination": {
+      "fr": "La Croix-Valmer, Côte d'Azur, France",
+      "en": "La Croix-Valmer, French Riviera, France"
+    },
+    "_geoloc": {
+      "lat": 43.18466864220626,
+      "lng": 6.583379057526514
+    },
+    "name": "Villa Sabbia",
+    "objectID": "7740"
+  },
+  {
+    "destination": {
+      "fr": "Zermatt, Alpes Suisses, Suisse",
+      "en": "Zermatt, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.0250588528249,
+      "lng": 7.746747880071022
+    },
+    "name": "Christiania Penthouse",
+    "objectID": "2775"
+  },
+  {
+    "destination": {
+      "fr": "Courchevel 1650 Moriond, Alpes Françaises, France",
+      "en": "Courchevel 1650 Moriond, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.41468747358370,
+      "lng": 6.649586775285809
+    },
+    "name": "Chalet Ascension",
+    "objectID": "5184"
+  },
+  {
+    "destination": {
+      "fr": "Zermatt, Alpes Suisses, Suisse",
+      "en": "Zermatt, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.02256771124272,
+      "lng": 7.746080851915766
+    },
+    "name": "Chalet Elbrus",
+    "objectID": "680"
+  },
+  {
+    "destination": {
+      "fr": "Pyla-sur-Mer, Sud-Ouest, France",
+      "en": "Pyla-sur-Mer, Southwest, France"
+    },
+    "_geoloc": {
+      "lat": 44.62905120693635,
+      "lng": -1.209070584814291
+    },
+    "name": "Villa Arguin",
+    "objectID": "8668"
+  },
+  {
+    "destination": {
+      "fr": "Verbier, Alpes Suisses, Suisse",
+      "en": "Verbier, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.09593350672479,
+      "lng": 7.230015877931129
+    },
+    "name": "Chalet Marmottière",
+    "objectID": "5035"
+  },
+  {
+    "destination": {
+      "fr": "Val d'Isère, Alpes Françaises, France",
+      "en": "Val d'Isère, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.44429020756208,
+      "lng": 6.983621670988737
+    },
+    "name": "Chalet Face à Face",
+    "objectID": "4980"
+  },
+  {
+    "destination": {
+      "fr": "Zermatt, Alpes Suisses, Suisse",
+      "en": "Zermatt, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.02122721736041,
+      "lng": 7.759835754299442
+    },
+    "name": "Chalet Mckinley",
+    "objectID": "1455"
+  },
+  {
+    "destination": {
+      "fr": "Courchevel 1850, Alpes Françaises, France",
+      "en": "Courchevel 1850, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.41508665418987,
+      "lng": 6.63307152211435
+    },
+    "name": "Chalet l'Arctique",
+    "objectID": "8593"
+  },
+  {
+    "destination": {
+      "fr": "Zermatt, Alpes Suisses, Suisse",
+      "en": "Zermatt, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.01536063017905,
+      "lng": 7.748133421590678
+    },
+    "name": "Chalet Shalimar",
+    "objectID": "645"
+  },
+  {
+    "destination": {
+      "fr": "Courchevel 1850, Alpes Françaises, France",
+      "en": "Courchevel 1850, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.40261947042255,
+      "lng": 6.637461214089587
+    },
+    "name": "Appartement Sasha 4",
+    "objectID": "8071"
+  },
+  {
+    "destination": {
+      "fr": "Sardaigne, Italie",
+      "en": "Sardinia, Italy"
+    },
+    "_geoloc": {
+      "lat": 41.04340592431707,
+      "lng": 9.51990197419459
+    },
+    "name": "Villa Aqa",
+    "objectID": "7677"
+  },
+  {
+    "destination": {
+      "fr": "Algarve, Portugal",
+      "en": "Algarve, Portugal"
+    },
+    "_geoloc": {
+      "lat": 37.06247614276466,
+      "lng": -8.050759405927765
+    },
+    "name": "Villa Acqua di Mare | Algarve",
+    "objectID": "4917"
+  },
+  {
+    "destination": {
+      "fr": "Verbier, Alpes Suisses, Suisse",
+      "en": "Verbier, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.08850032408864,
+      "lng": 7.23934802890677
+    },
+    "name": "Chalet La Rochette",
+    "objectID": "8612"
+  },
+  {
+    "destination": {
+      "fr": "Lech, Autriche",
+      "en": "Lech, Austria"
+    },
+    "_geoloc": {
+      "lat": 47.22443627659191,
+      "lng": 10.14838644624815
+    },
+    "name": "Chalech L",
+    "objectID": "4608"
+  },
+  {
+    "destination": {
+      "fr": "Presqu'ile Saint-Tropez, Côte d'Azur, France",
+      "en": "Saint Tropez Peninsula, French Riviera, France"
+    },
+    "_geoloc": {
+      "lat": 43.25657893147039,
+      "lng": 6.668234882674748
+    },
+    "name": "Villa Trudon",
+    "objectID": "3637"
+  },
+  {
+    "destination": {
+      "fr": "Zermatt, Alpes Suisses, Suisse",
+      "en": "Zermatt, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.01754625278622,
+      "lng": 7.737424358988592
+    },
+    "name": "Appartement Christiania 7",
+    "objectID": "1681"
+  },
+  {
+    "destination": {
+      "fr": "Ibiza, Îles des Baléares, Espagne",
+      "en": "Ibiza, Balearic islands, Spain"
+    },
+    "_geoloc": {
+      "lat": 38.87945557809682,
+      "lng": 1.334752248799630
+    },
+    "name": "Villa Mabrun",
+    "objectID": "1863"
+  },
+  {
+    "destination": {
+      "fr": "Crest-Voland, Alpes Françaises, France",
+      "en": "Crest-Voland, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.7836007713035,
+      "lng": 6.500895624094796
+    },
+    "name": "Chalet Zylkène Diamant",
+    "objectID": "5968"
+  },
+  {
+    "destination": {
+      "fr": "Marbella, Andalousie, Espagne",
+      "en": "Marbella, Andalusia, Spain"
+    },
+    "_geoloc": {
+      "lat": 36.50766196000092,
+      "lng": -4.89910758899553
+    },
+    "name": "Villa Neroli",
+    "objectID": "7406"
+  },
+  {
+    "destination": {
+      "fr": "Sankt Anton, Autriche",
+      "en": "Sankt Anton, Austria"
+    },
+    "_geoloc": {
+      "lat": 47.13939946024727,
+      "lng": 10.27881204750108
+    },
+    "name": "Chalet Maria Schnee",
+    "objectID": "613"
+  },
+  {
+    "destination": {
+      "fr": "Calvi, Corse, France",
+      "en": "Calvi, Corsica, France"
+    },
+    "_geoloc": {
+      "lat": 42.56913268941183,
+      "lng": 8.753316203952949
+    },
+    "name": "Villa Revellata",
+    "objectID": "5618"
+  },
+  {
+    "destination": {
+      "fr": "Deauville, Normandie, France",
+      "en": "Deauville, Normandy, France"
+    },
+    "_geoloc": {
+      "lat": 49.35933550037199,
+      "lng": 0.06460815296730855
+    },
+    "name": "Villa des Glycines",
+    "objectID": "4660"
+  },
+  {
+    "destination": {
+      "fr": "Zermatt, Alpes Suisses, Suisse",
+      "en": "Zermatt, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.0158905796962,
+      "lng": 7.738803066281881
+    },
+    "name": "Appartement Alex",
+    "objectID": "704"
+  },
+  {
+    "destination": {
+      "fr": "Méribel, Alpes Françaises, France",
+      "en": "Méribel, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.40281052361187,
+      "lng": 6.561271368236112
+    },
+    "name": "Chalet Altius",
+    "objectID": "3442"
+  },
+  {
+    "destination": {
+      "fr": "Paris, France",
+      "en": "Paris, France"
+    },
+    "_geoloc": {
+      "lat": 48.86622490537522,
+      "lng": 2.31000613034109
+    },
+    "name": "Villa Marceau",
+    "objectID": "5098"
+  },
+  {
+    "destination": {
+      "fr": "Région de Porto-Vecchio, Corse, France",
+      "en": "Region of Porto-Vecchio, Corsica, France"
+    },
+    "_geoloc": {
+      "lat": 41.69769888131595,
+      "lng": 9.37365108124361
+    },
+    "name": "Villa Muvra",
+    "objectID": "8022"
+  },
+  {
+    "destination": {
+      "fr": "Megève, Alpes Françaises, France",
+      "en": "Megève, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.85128401478033,
+      "lng": 6.619740774352824
+    },
+    "name": "Chalet Monza",
+    "objectID": "8506"
+  },
+  {
+    "destination": {
+      "fr": "Lech, Autriche",
+      "en": "Lech, Austria"
+    },
+    "_geoloc": {
+      "lat": 47.20952326542197,
+      "lng": 10.14647160004925
+    },
+    "name": "Brunnenhof Penthouse",
+    "objectID": "5020"
+  },
+  {
+    "destination": {
+      "fr": "Pyla-sur-Mer, Sud-Ouest, France",
+      "en": "Pyla-sur-Mer, Southwest, France"
+    },
+    "_geoloc": {
+      "lat": 44.60465229580418,
+      "lng": -1.203543362580651
+    },
+    "name": "Villa Océana",
+    "objectID": "6076"
+  },
+  {
+    "destination": {
+      "fr": "Méribel, Alpes Françaises, France",
+      "en": "Méribel, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.3873182960419,
+      "lng": 6.576557653912638
+    },
+    "name": "Appartement Nanuq",
+    "objectID": "8521"
+  },
+  {
+    "destination": {
+      "fr": "Courchevel 1850, Alpes Françaises, France",
+      "en": "Courchevel 1850, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.41848863533122,
+      "lng": 6.62292084016834
+    },
+    "name": "Penthouse Rond Point Des Pistes 701",
+    "objectID": "8455"
+  },
+  {
+    "destination": {
+      "fr": "Val d'Isère, Alpes Françaises, France",
+      "en": "Val d'Isère, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.44434368288235,
+      "lng": 6.974590370617121
+    },
+    "name": "Chalet Kitsune",
+    "objectID": "7917"
+  },
+  {
+    "destination": {
+      "fr": "Val d'Isère, Alpes Françaises, France",
+      "en": "Val d'Isère, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.45297372315477,
+      "lng": 6.972723122637761
+    },
+    "name": "Chalet 1855",
+    "objectID": "8091"
+  },
+  {
+    "destination": {
+      "fr": "Lech, Autriche",
+      "en": "Lech, Austria"
+    },
+    "_geoloc": {
+      "lat": 47.20935855103258,
+      "lng": 10.14078840193690
+    },
+    "name": "Chalech M",
+    "objectID": "5030"
+  },
+  {
+    "destination": {
+      "fr": "Cap Ferret, Sud-Ouest, France",
+      "en": "Cap Ferret, Southwest, France"
+    },
+    "_geoloc": {
+      "lat": 44.71024943252059,
+      "lng": -1.227515581718322
+    },
+    "name": "Villa de l'Hermitage",
+    "objectID": "8274"
+  },
+  {
+    "destination": {
+      "fr": "Lech, Autriche",
+      "en": "Lech, Austria"
+    },
+    "_geoloc": {
+      "lat": 47.2197572610993,
+      "lng": 10.15015305281824
+    },
+    "name": "Penthouse Nidus",
+    "objectID": "2120"
+  },
+  {
+    "destination": {
+      "fr": "Val d'Isère, Alpes Françaises, France",
+      "en": "Val d'Isère, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.44406812787663,
+      "lng": 7.001673092260445
+    },
+    "name": "Chalet Lashca",
+    "objectID": "8914"
+  },
+  {
+    "destination": {
+      "fr": "Comporta & Melides, Portugal",
+      "en": "Comporta & Melides, Portugal"
+    },
+    "_geoloc": {
+      "lat": 38.28950194572902,
+      "lng": -8.768470105651708
+    },
+    "name": "Villa A Capella",
+    "objectID": "8207"
+  },
+  {
+    "destination": {
+      "fr": "Verbier, Alpes Suisses, Suisse",
+      "en": "Verbier, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.10712693826017,
+      "lng": 7.235829047123622
+    },
+    "name": "Le Daray Penthouse",
+    "objectID": "726"
+  },
+  {
+    "destination": {
+      "fr": "Cannes, Côte d'Azur, France",
+      "en": "Cannes, French Riviera, France"
+    },
+    "_geoloc": {
+      "lat": 43.5636266177606,
+      "lng": 7.06278703431232
+    },
+    "name": "Villa Mala",
+    "objectID": "7185"
+  },
+  {
+    "destination": {
+      "fr": "Comporta & Melides, Portugal",
+      "en": "Comporta & Melides, Portugal"
+    },
+    "_geoloc": {
+      "lat": 38.32834874410414,
+      "lng": -8.770083916010297
+    },
+    "name": "Villa Carragueira",
+    "objectID": "2789"
+  },
+  {
+    "destination": {
+      "fr": "Ramatuelle, Côte d'Azur, France",
+      "en": "Ramatuelle, French Riviera, France"
+    },
+    "_geoloc": {
+      "lat": 43.22445356416348,
+      "lng": 6.65946107677031
+    },
+    "name": "Villa Grant",
+    "objectID": "2419"
+  },
+  {
+    "destination": {
+      "fr": "Courchevel 1550 Le Village, Alpes Françaises, France",
+      "en": "Courchevel 1550 Le Village, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.42184933858266,
+      "lng": 6.63749643851637
+    },
+    "name": "Chalet Nid d'hiver",
+    "objectID": "8965"
+  },
+  {
+    "destination": {
+      "fr": "Région de Porto-Vecchio, Corse, France",
+      "en": "Region of Porto-Vecchio, Corsica, France"
+    },
+    "_geoloc": {
+      "lat": 41.68506734948299,
+      "lng": 9.387352760995748
+    },
+    "name": "Azzu Resort",
+    "objectID": "7966"
+  },
+  {
+    "destination": {
+      "fr": "Région de Porto-Vecchio, Corse, France",
+      "en": "Region of Porto-Vecchio, Corsica, France"
+    },
+    "_geoloc": {
+      "lat": 41.61546100707164,
+      "lng": 9.276606211271877
+    },
+    "name": "Villa A Nocca",
+    "objectID": "7871"
+  },
+  {
+    "destination": {
+      "fr": "Sankt Anton, Autriche",
+      "en": "Sankt Anton, Austria"
+    },
+    "_geoloc": {
+      "lat": 47.11984732408710,
+      "lng": 10.24431875829454
+    },
+    "name": "Kikombe Lodge",
+    "objectID": "6143"
+  },
+  {
+    "destination": {
+      "fr": "Val d'Isère, Alpes Françaises, France",
+      "en": "Val d'Isère, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.45454729643948,
+      "lng": 6.982989412724987
+    },
+    "name": "Grand Pré 2",
+    "objectID": "4986"
+  },
+  {
+    "destination": {
+      "fr": "Région de Porto-Vecchio, Corse, France",
+      "en": "Region of Porto-Vecchio, Corsica, France"
+    },
+    "_geoloc": {
+      "lat": 41.68675243465803,
+      "lng": 9.379311927367073
+    },
+    "name": "Villa Caramontinu",
+    "objectID": "4900"
+  },
+  {
+    "destination": {
+      "fr": "Verbier, Alpes Suisses, Suisse",
+      "en": "Verbier, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.09515497080628,
+      "lng": 7.224667824133186
+    },
+    "name": "Appartement Corbettaz",
+    "objectID": "8919"
+  },
+  {
+    "destination": {
+      "fr": "Verbier, Alpes Suisses, Suisse",
+      "en": "Verbier, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.10703886509742,
+      "lng": 7.226201941620925
+    },
+    "name": "Chalet Grand Coeur",
+    "objectID": "6426"
+  },
+  {
+    "destination": {
+      "fr": "Lech, Autriche",
+      "en": "Lech, Austria"
+    },
+    "_geoloc": {
+      "lat": 47.21453522472302,
+      "lng": 10.14117587734172
+    },
+    "name": "Brunnenhof 13",
+    "objectID": "5019"
+  },
+  {
+    "destination": {
+      "fr": "Ramatuelle, Côte d'Azur, France",
+      "en": "Ramatuelle, French Riviera, France"
+    },
+    "_geoloc": {
+      "lat": 43.19359063438399,
+      "lng": 6.635498707464551
+    },
+    "name": "Villa Rossa",
+    "objectID": "3527"
+  },
+  {
+    "destination": {
+      "fr": "Région de Porto-Vecchio, Corse, France",
+      "en": "Region of Porto-Vecchio, Corsica, France"
+    },
+    "_geoloc": {
+      "lat": 41.62408180797348,
+      "lng": 9.348655787183574
+    },
+    "name": "Casa Calella",
+    "objectID": "6758"
+  },
+  {
+    "destination": {
+      "fr": "Région de Porto-Vecchio, Corse, France",
+      "en": "Region of Porto-Vecchio, Corsica, France"
+    },
+    "_geoloc": {
+      "lat": 41.64443536450535,
+      "lng": 9.35817797851458
+    },
+    "name": "Villa Lavu",
+    "objectID": "7268"
+  },
+  {
+    "destination": {
+      "fr": "Cap d'Antibes, Côte d'Azur, France",
+      "en": "Cap d'Antibes, French Riviera, France"
+    },
+    "_geoloc": {
+      "lat": 43.55433396760116,
+      "lng": 7.134997149116834
+    },
+    "name": "Villa Rive Bleue",
+    "objectID": "5405"
+  },
+  {
+    "destination": {
+      "fr": "Val d'Isère, Alpes Françaises, France",
+      "en": "Val d'Isère, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.45297372315477,
+      "lng": 6.972723122637761
+    },
+    "name": "Chalet 1850",
+    "objectID": "8221"
+  },
+  {
+    "destination": {
+      "fr": "Verbier, Alpes Suisses, Suisse",
+      "en": "Verbier, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.09282232855438,
+      "lng": 7.228933935156714
+    },
+    "name": "Fleur de Lin",
+    "objectID": "5042"
+  },
+  {
+    "destination": {
+      "fr": "La Croix-Valmer, Côte d'Azur, France",
+      "en": "La Croix-Valmer, French Riviera, France"
+    },
+    "_geoloc": {
+      "lat": 43.19368271679691,
+      "lng": 6.583778912268085
+    },
+    "name": "Villa La Finca",
+    "objectID": "4224"
+  },
+  {
+    "destination": {
+      "fr": "Saint-Rémy-de-Provence & environs, Provence, France",
+      "en": "Saint-Remy-de-Provence & surroundings, Provence, France"
+    },
+    "_geoloc": {
+      "lat": 43.78468477480913,
+      "lng": 4.841376477961303
+    },
+    "name": "Villa Allure",
+    "objectID": "3861"
+  },
+  {
+    "destination": {
+      "fr": "Ibiza, Îles des Baléares, Espagne",
+      "en": "Ibiza, Balearic islands, Spain"
+    },
+    "_geoloc": {
+      "lat": 38.91442755156562,
+      "lng": 1.390806898077575
+    },
+    "name": "Villa Doleane",
+    "objectID": "6101"
+  },
+  {
+    "destination": {
+      "fr": "Porto Heli, Péloponnèse, Grèce",
+      "en": "Porto Heli, Peloponnese, Greece"
+    },
+    "_geoloc": {
+      "lat": 37.31703456658024,
+      "lng": 23.18502507675331
+    },
+    "name": "Villa Halieis",
+    "objectID": "6432"
+  },
+  {
+    "destination": {
+      "fr": "Cap Ferret, Sud-Ouest, France",
+      "en": "Cap Ferret, Southwest, France"
+    },
+    "_geoloc": {
+      "lat": 44.71678295989978,
+      "lng": -1.198006407634273
+    },
+    "name": "Villa de la Pointe aux Chevaux",
+    "objectID": "8812"
+  },
+  {
+    "destination": {
+      "fr": "Hyères, Côte d'Azur, France",
+      "en": "Hyères, French Riviera, France"
+    },
+    "_geoloc": {
+      "lat": 43.09600705069912,
+      "lng": 6.020830465166437
+    },
+    "name": "Domaine Méditerranée",
+    "objectID": "3087"
+  },
+  {
+    "destination": {
+      "fr": "Province de Sienne, Toscane, Italie",
+      "en": "Province of Siena, Tuscany, Italy"
+    },
+    "_geoloc": {
+      "lat": 43.00449946727861,
+      "lng": 11.89086615670980
+    },
+    "name": "Villa Bludivigna",
+    "objectID": "7039"
+  },
+  {
+    "destination": {
+      "fr": "Sardaigne, Italie",
+      "en": "Sardinia, Italy"
+    },
+    "_geoloc": {
+      "lat": 41.10647057487669,
+      "lng": 9.459300929199205
+    },
+    "name": "Villa Azzura",
+    "objectID": "9004"
+  },
+  {
+    "destination": {
+      "fr": "Courchevel 1850, Alpes Françaises, France",
+      "en": "Courchevel 1850, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.40663249300561,
+      "lng": 6.632757789525022
+    },
+    "name": "Appartement Sasha 3",
+    "objectID": "8735"
+  },
+  {
+    "destination": {
+      "fr": "Paris, France",
+      "en": "Paris, France"
+    },
+    "_geoloc": {
+      "lat": 48.86414249801440,
+      "lng": 2.304402711200334
+    },
+    "name": "Appartement Rodin",
+    "objectID": "8828"
+  },
+  {
+    "destination": {
+      "fr": "Lech, Autriche",
+      "en": "Lech, Austria"
+    },
+    "_geoloc": {
+      "lat": 47.21101151784673,
+      "lng": 10.14132327206427
+    },
+    "name": "Chalech S",
+    "objectID": "4596"
+  },
+  {
+    "destination": {
+      "fr": "Marrakech et Alentours, Maroc",
+      "en": "Marrakech and Surroundings, Morocco"
+    },
+    "_geoloc": {
+      "lat": 31.66417627243410,
+      "lng": -7.906936582882183
+    },
+    "name": "Villa Dar El Sadaka",
+    "objectID": "1787"
+  },
+  {
+    "destination": {
+      "fr": "Paros, Îles des Cyclades, Grèce",
+      "en": "Paros, Cyclades, Greece"
+    },
+    "_geoloc": {
+      "lat": 37.07002418371749,
+      "lng": 25.13540024324926
+    },
+    "name": "Villa Gemmah",
+    "objectID": "7602"
+  },
+  {
+    "destination": {
+      "fr": "Verbier, Alpes Suisses, Suisse",
+      "en": "Verbier, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.09554747357786,
+      "lng": 7.233857756873167
+    },
+    "name": "Apartment Grignote",
+    "objectID": "8065"
+  },
+  {
+    "destination": {
+      "fr": "Région de Porto-Vecchio, Corse, France",
+      "en": "Region of Porto-Vecchio, Corsica, France"
+    },
+    "_geoloc": {
+      "lat": 41.72535744901262,
+      "lng": 9.402001848695196
+    },
+    "name": "Casa Nerea",
+    "objectID": "8310"
+  },
+  {
+    "destination": {
+      "fr": "Val d'Isère, Alpes Françaises, France",
+      "en": "Val d'Isère, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.43591757574166,
+      "lng": 6.979764857484841
+    },
+    "name": "Grand Pré 4",
+    "objectID": "4612"
+  },
+  {
+    "destination": {
+      "fr": "Verbier, Alpes Suisses, Suisse",
+      "en": "Verbier, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.10340539523833,
+      "lng": 7.229814167759716
+    },
+    "name": "Apartment Madelia",
+    "objectID": "6431"
+  },
+  {
+    "destination": {
+      "fr": "Méribel, Alpes Françaises, France",
+      "en": "Méribel, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.41622939103824,
+      "lng": 6.562902222312229
+    },
+    "name": "Chalet La Loze",
+    "objectID": "5034"
+  },
+  {
+    "destination": {
+      "fr": "Majorque, Îles des Baléares, Espagne",
+      "en": "Mallorca, Balearic islands, Spain"
+    },
+    "_geoloc": {
+      "lat": 39.84883687985226,
+      "lng": 3.075956983136281
+    },
+    "name": "Can Esmeralda",
+    "objectID": "7731"
+  },
+  {
+    "destination": {
+      "fr": "Lech, Autriche",
+      "en": "Lech, Austria"
+    },
+    "_geoloc": {
+      "lat": 47.21447251770175,
+      "lng": 10.14340114168373
+    },
+    "name": "Balegia Apartment 4",
+    "objectID": "5792"
+  },
+  {
+    "destination": {
+      "fr": "Sainte-Maxime, Côte d'Azur, France",
+      "en": "Sainte-Maxime, French Riviera, France"
+    },
+    "_geoloc": {
+      "lat": 43.30244445689054,
+      "lng": 6.619592265355038
+    },
+    "name": "Villa Oréal",
+    "objectID": "6908"
+  },
+  {
+    "destination": {
+      "fr": "Trouville, Normandie, France",
+      "en": "Trouville, Normandy, France"
+    },
+    "_geoloc": {
+      "lat": 49.40400451325073,
+      "lng": 0.1342389204146514
+    },
+    "name": "Villa Assia",
+    "objectID": "3753"
+  },
+  {
+    "destination": {
+      "fr": "Courchevel 1550 Le Village, Alpes Françaises, France",
+      "en": "Courchevel 1550 Le Village, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.41390933928170,
+      "lng": 6.638987323512731
+    },
+    "name": "Penthouse Phoenix 901 Le George",
+    "objectID": "6008"
+  },
+  {
+    "destination": {
+      "fr": "Megève, Alpes Françaises, France",
+      "en": "Megève, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.87757685476874,
+      "lng": 6.638930783094174
+    },
+    "name": "Chalet La Forge",
+    "objectID": "8601"
+  },
+  {
+    "destination": {
+      "fr": "Cap Ferret, Sud-Ouest, France",
+      "en": "Cap Ferret, Southwest, France"
+    },
+    "_geoloc": {
+      "lat": 44.64717150761828,
+      "lng": -1.2555922817219
+    },
+    "name": "Villa Lara",
+    "objectID": "3554"
+  },
+  {
+    "destination": {
+      "fr": "Courchevel 1850, Alpes Françaises, France",
+      "en": "Courchevel 1850, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.41417896062333,
+      "lng": 6.636126117725793
+    },
+    "name": "Appartement Le Pralong 601",
+    "objectID": "6009"
+  },
+  {
+    "destination": {
+      "fr": "Cap Ferret, Sud-Ouest, France",
+      "en": "Cap Ferret, Southwest, France"
+    },
+    "_geoloc": {
+      "lat": 44.63593448614407,
+      "lng": -1.254347594701230
+    },
+    "name": "Villa de la Pointe",
+    "objectID": "3102"
+  },
+  {
+    "destination": {
+      "fr": "Cap Ferret, Sud-Ouest, France",
+      "en": "Cap Ferret, Southwest, France"
+    },
+    "_geoloc": {
+      "lat": 44.67722575292372,
+      "lng": -1.247653908920474
+    },
+    "name": "Villa Omnia",
+    "objectID": "2937"
+  },
+  {
+    "destination": {
+      "fr": "Sankt Anton, Autriche",
+      "en": "Sankt Anton, Austria"
+    },
+    "_geoloc": {
+      "lat": 47.13557423869656,
+      "lng": 10.25451107371667
+    },
+    "name": "Villa Villekulla",
+    "objectID": "4607"
+  },
+  {
+    "destination": {
+      "fr": "Courchevel 1850, Alpes Françaises, France",
+      "en": "Courchevel 1850, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.41677615987221,
+      "lng": 6.637776657603989
+    },
+    "name": "Appartement White Peak",
+    "objectID": "7991"
+  },
+  {
+    "destination": {
+      "fr": "Verbier, Alpes Suisses, Suisse",
+      "en": "Verbier, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.09991140940579,
+      "lng": 7.224031304321946
+    },
+    "name": "Chalet Cortil",
+    "objectID": "7992"
+  },
+  {
+    "destination": {
+      "fr": "Verbier, Alpes Suisses, Suisse",
+      "en": "Verbier, Swiss Alps, Switzerland"
+    },
+    "_geoloc": {
+      "lat": 46.10298177606277,
+      "lng": 7.230431304432077
+    },
+    "name": "Chalet Albert-Luc",
+    "objectID": "8090"
+  },
+  {
+    "destination": {
+      "fr": "Cap Ferret, Sud-Ouest, France",
+      "en": "Cap Ferret, Southwest, France"
+    },
+    "_geoloc": {
+      "lat": 44.66134418256153,
+      "lng": -1.249808018025597
+    },
+    "name": "Villa Dorea",
+    "objectID": "8064"
+  },
+  {
+    "destination": {
+      "fr": "Lech, Autriche",
+      "en": "Lech, Austria"
+    },
+    "_geoloc": {
+      "lat": 47.21069420830338,
+      "lng": 10.15038017625795
+    },
+    "name": "Brunnenhof 10",
+    "objectID": "5016"
+  },
+  {
+    "destination": {
+      "fr": "Porto Heli, Péloponnèse, Grèce",
+      "en": "Porto Heli, Peloponnese, Greece"
+    },
+    "_geoloc": {
+      "lat": 37.39366438555184,
+      "lng": 23.08588778714035
+    },
+    "name": "Villa Dwell",
+    "objectID": "6562"
+  },
+  {
+    "destination": {
+      "fr": "Pyla-sur-Mer, Sud-Ouest, France",
+      "en": "Pyla-sur-Mer, Southwest, France"
+    },
+    "_geoloc": {
+      "lat": 44.63088116787785,
+      "lng": -1.204018327157244
+    },
+    "name": "Villa Française",
+    "objectID": "3370"
+  },
+  {
+    "destination": {
+      "fr": "Ostuni, Les Pouilles, Italie",
+      "en": "Ostuni, Puglia, Italy"
+    },
+    "_geoloc": {
+      "lat": 40.61398598993719,
+      "lng": 17.65391688896415
+    },
+    "name": "Masseria Ozen",
+    "objectID": "6458"
+  },
+  {
+    "destination": {
+      "fr": "Val d'Isère, Alpes Françaises, France",
+      "en": "Val d'Isère, French Alps, France"
+    },
+    "_geoloc": {
+      "lat": 45.44397436507063,
+      "lng": 6.977484988561159
+    },
+    "name": "Chalet Abade",
+    "objectID": "2613"
+  }
+]
